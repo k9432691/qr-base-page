@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Logistics Company</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+    .poster {
+      max-width: 90%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .call-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: #0078D7;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    .call-button:hover {
+      background: #005a9e;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Our Logistics Service</h1>
+  
+  <!-- Replace poster.jpg with your real file name -->
+  <img src="poster.jpg" alt="Company Poster" class="poster">
+  
+  <!-- Replace phone number with your own -->
+  <br>
+  <a href="tel:+917002217037" class="call-button">📞 Call Us Now</a>
+</body>
+</html>
